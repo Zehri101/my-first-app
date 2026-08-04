@@ -37,7 +37,7 @@ export default function Home() {
           Available for Freelance Projects
         </div>
         <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight bg-gradient-to-r from-white via-slate-200 to-slate-400 bg-clip-text text-transparent">
-          Hi, I'm <span className="text-emerald-400">Dell</span>
+          Hi, I'm <span className="text-emerald-400">BABAR ASLAM</span>
         </h1>
         <p className="text-xl md:text-2xl text-slate-400 max-w-2xl font-light leading-relaxed">
           A Full-Stack Developer specializing in building high-performance web applications using <span className="text-slate-200 font-normal">React</span>, <span className="text-slate-200 font-normal">Next.js</span>, and <span className="text-slate-200 font-normal">Tailwind CSS</span>.
@@ -95,7 +95,7 @@ export default function Home() {
         
         <form onSubmit={handleSubmit} className="space-y-4 p-6 rounded-2xl bg-slate-900 border border-slate-800">
           <div>
-            <label className="block text-xs font-medium uppercase tracking-wider text-slate-400 mb-2">Your Email</label>
+            <label className="block text-xs font-medium uppercase tracking-wider text-slate-400 mb-2">babaraslambuitems@gmail.com</label>
             <input 
               type="email" 
               value={email}
