@@ -95,7 +95,7 @@ export default function Home() {
         
         <form onSubmit={handleSubmit} className="space-y-4 p-6 rounded-2xl bg-slate-900 border border-slate-800">
           <div>
-            <label className="block text-xs font-medium uppercase tracking-wider text-slate-400 mb-2">babaraslambuitems@gmail.com</label>
+            <label className="block text-xs font-medium uppercase tracking-wider text-slate-400 mb-2">Email</label>
             <input 
               type="email" 
               value={email}
