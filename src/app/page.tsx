@@ -125,7 +125,7 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="text-center py-8 text-xs text-slate-600 border-t border-slate-900/60 max-w-5xl mx-auto">
-        © {new Date().getFullYear()} Dell. All rights reserved.
+        © {new Date().getFullYear()} Developer. All rights reserved.
       </footer>
     </div>
   );
